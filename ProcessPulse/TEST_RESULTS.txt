@@ -1,0 +1,37 @@
+
+PROCESSPULSE — VERIFICATION RECORD
+Date: 2026-12-06
+
+PREVIOUSLY VERIFIED
+
+- Python source files passed AST syntax validation.
+- Automated unit tests: 6 passed.
+- Sample event-log integration: 49 events across 12 cases.
+- Process metrics and anomaly scoring completed successfully.
+- Local insight fallback and report generation passed.
+- Gemini request/response handling tested with mocked success and timeout responses.
+- Streamlit application flow smoke-tested using a lightweight UI stub.
+- All packaged files were non-empty.
+- ZIP archive integrity check passed.
+
+NOT VERIFIED
+
+- Real Streamlit browser rendering.
+- Live Gemini API generation using a real API key.
+- Cloud deployment.
+
+IMPORTANT NOTES
+
+- Without a Gemini API key, ProcessPulse uses a local explanation template.
+  This is not generative AI.
+- Anomaly flags are review signals, not proof of fraud, misconduct,
+  or control failure.
+- UI smoke testing does not replace actual browser testing.
+
+CURRENT UPDATE STATUS
+
+The project source files and tests have subsequently been revised.
+The previous six-test result does not establish that the revised
+project passes all tests.
+
+A fresh test run and integration verification are required.
