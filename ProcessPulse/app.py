@@ -223,7 +223,7 @@ try:
         data_label = uploaded_file.name
 
     elif use_sample:
-        df = load_event_log("data/sample_event_logs.csv")
+        df = load_event_log("ProcessPulse/data/sample_event_logs.csv")
         data_label = "Sample dataset"
 
     else:
